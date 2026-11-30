@@ -1,0 +1,442 @@
+[
+ {
+  "id": 1,
+  "title": "Frontend Developer (React)",
+  "company": "Lạc Việt Tech",
+  "location": "TP. Hồ Chí Minh",
+  "type": "Toàn thời gian",
+  "level": "Junior",
+  "salaryMin": 15000000,
+  "salaryMax": 25000000,
+  "tags": [
+   "React",
+   "TypeScript",
+   "Tailwind"
+  ],
+  "description": "Lạc Việt Tech cần tuyển vị trí Frontend Developer (React) tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về React và TypeScript",
+   "Biết sử dụng Tailwind trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 2,
+  "title": "Backend Developer (Node.js)",
+  "company": "Sao Mai Software",
+  "location": "TP. Hồ Chí Minh",
+  "type": "Toàn thời gian",
+  "level": "Middle",
+  "salaryMin": 25000000,
+  "salaryMax": 40000000,
+  "tags": [
+   "Node.js",
+   "PostgreSQL",
+   "Docker"
+  ],
+  "description": "Sao Mai Software cần tuyển vị trí Backend Developer (Node.js) tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về Node.js và PostgreSQL",
+   "Biết sử dụng Docker trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 3,
+  "title": "UI/UX Designer",
+  "company": "Hoa Sen Studio",
+  "location": "Hà Nội",
+  "type": "Toàn thời gian",
+  "level": "Middle",
+  "salaryMin": 18000000,
+  "salaryMax": 30000000,
+  "tags": [
+   "Figma",
+   "Prototype",
+   "Research"
+  ],
+  "description": "Hoa Sen Studio cần tuyển vị trí UI/UX Designer tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về Figma và Prototype",
+   "Biết sử dụng Research trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 4,
+  "title": "Data Analyst",
+  "company": "Mekong Data",
+  "location": "TP. Hồ Chí Minh",
+  "type": "Toàn thời gian",
+  "level": "Junior",
+  "salaryMin": 14000000,
+  "salaryMax": 22000000,
+  "tags": [
+   "SQL",
+   "Power BI",
+   "Excel"
+  ],
+  "description": "Mekong Data cần tuyển vị trí Data Analyst tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về SQL và Power BI",
+   "Biết sử dụng Excel trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 5,
+  "title": "DevOps Engineer",
+  "company": "Rồng Xanh Cloud",
+  "location": "Hà Nội",
+  "type": "Toàn thời gian",
+  "level": "Senior",
+  "salaryMin": 40000000,
+  "salaryMax": 65000000,
+  "tags": [
+   "AWS",
+   "Kubernetes",
+   "CI/CD"
+  ],
+  "description": "Rồng Xanh Cloud cần tuyển vị trí DevOps Engineer tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về AWS và Kubernetes",
+   "Biết sử dụng CI/CD trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 6,
+  "title": "QA Engineer",
+  "company": "Bến Thành Labs",
+  "location": "TP. Hồ Chí Minh",
+  "type": "Toàn thời gian",
+  "level": "Junior",
+  "salaryMin": 12000000,
+  "salaryMax": 20000000,
+  "tags": [
+   "Cypress",
+   "Test case",
+   "Jira"
+  ],
+  "description": "Bến Thành Labs cần tuyển vị trí QA Engineer tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về Cypress và Test case",
+   "Biết sử dụng Jira trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 7,
+  "title": "Mobile Developer (Flutter)",
+  "company": "Phù Sa Mobile",
+  "location": "Đà Nẵng",
+  "type": "Toàn thời gian",
+  "level": "Middle",
+  "salaryMin": 22000000,
+  "salaryMax": 38000000,
+  "tags": [
+   "Flutter",
+   "Dart",
+   "Firebase"
+  ],
+  "description": "Phù Sa Mobile cần tuyển vị trí Mobile Developer (Flutter) tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về Flutter và Dart",
+   "Biết sử dụng Firebase trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 8,
+  "title": "Thực tập sinh Frontend",
+  "company": "Lạc Việt Tech",
+  "location": "TP. Hồ Chí Minh",
+  "type": "Thực tập",
+  "level": "Intern",
+  "salaryMin": 4000000,
+  "salaryMax": 7000000,
+  "tags": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "description": "Lạc Việt Tech cần tuyển vị trí Thực tập sinh Frontend tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về HTML và CSS",
+   "Biết sử dụng JavaScript trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 9,
+  "title": "Product Manager",
+  "company": "Tre Xanh Digital",
+  "location": "Hà Nội",
+  "type": "Toàn thời gian",
+  "level": "Senior",
+  "salaryMin": 45000000,
+  "salaryMax": 70000000,
+  "tags": [
+   "Roadmap",
+   "Agile",
+   "Analytics"
+  ],
+  "description": "Tre Xanh Digital cần tuyển vị trí Product Manager tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về Roadmap và Agile",
+   "Biết sử dụng Analytics trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 10,
+  "title": "Java Backend Developer",
+  "company": "Sao Mai Software",
+  "location": "Hà Nội",
+  "type": "Toàn thời gian",
+  "level": "Senior",
+  "salaryMin": 35000000,
+  "salaryMax": 55000000,
+  "tags": [
+   "Java",
+   "Spring Boot",
+   "Microservices"
+  ],
+  "description": "Sao Mai Software cần tuyển vị trí Java Backend Developer tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về Java và Spring Boot",
+   "Biết sử dụng Microservices trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 11,
+  "title": "Digital Marketing Executive",
+  "company": "Hoa Sen Studio",
+  "location": "TP. Hồ Chí Minh",
+  "type": "Toàn thời gian",
+  "level": "Junior",
+  "salaryMin": 12000000,
+  "salaryMax": 18000000,
+  "tags": [
+   "SEO",
+   "Google Ads",
+   "Content"
+  ],
+  "description": "Hoa Sen Studio cần tuyển vị trí Digital Marketing Executive tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về SEO và Google Ads",
+   "Biết sử dụng Content trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 12,
+  "title": "Business Analyst",
+  "company": "Mekong Data",
+  "location": "Đà Nẵng",
+  "type": "Toàn thời gian",
+  "level": "Middle",
+  "salaryMin": 20000000,
+  "salaryMax": 32000000,
+  "tags": [
+   "BRD",
+   "UML",
+   "SQL"
+  ],
+  "description": "Mekong Data cần tuyển vị trí Business Analyst tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về BRD và UML",
+   "Biết sử dụng SQL trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 13,
+  "title": "Machine Learning Engineer",
+  "company": "Rồng Xanh Cloud",
+  "location": "TP. Hồ Chí Minh",
+  "type": "Toàn thời gian",
+  "level": "Senior",
+  "salaryMin": 50000000,
+  "salaryMax": 80000000,
+  "tags": [
+   "Python",
+   "PyTorch",
+   "MLOps"
+  ],
+  "description": "Rồng Xanh Cloud cần tuyển vị trí Machine Learning Engineer tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về Python và PyTorch",
+   "Biết sử dụng MLOps trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 14,
+  "title": "Fullstack Developer (Next.js)",
+  "company": "Bến Thành Labs",
+  "location": "Làm việc từ xa",
+  "type": "Toàn thời gian",
+  "level": "Middle",
+  "salaryMin": 28000000,
+  "salaryMax": 45000000,
+  "tags": [
+   "Next.js",
+   "TypeScript",
+   "Prisma"
+  ],
+  "description": "Bến Thành Labs cần tuyển vị trí Fullstack Developer (Next.js) tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về Next.js và TypeScript",
+   "Biết sử dụng Prisma trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 15,
+  "title": "Security Engineer",
+  "company": "Phù Sa Mobile",
+  "location": "Hà Nội",
+  "type": "Toàn thời gian",
+  "level": "Senior",
+  "salaryMin": 42000000,
+  "salaryMax": 68000000,
+  "tags": [
+   "Pentest",
+   "OWASP",
+   "SIEM"
+  ],
+  "description": "Phù Sa Mobile cần tuyển vị trí Security Engineer tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về Pentest và OWASP",
+   "Biết sử dụng SIEM trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 16,
+  "title": "Customer Support (Tech)",
+  "company": "Tre Xanh Digital",
+  "location": "Đà Nẵng",
+  "type": "Bán thời gian",
+  "level": "Junior",
+  "salaryMin": 8000000,
+  "salaryMax": 12000000,
+  "tags": [
+   "Zendesk",
+   "Tiếng Anh",
+   "Giao tiếp"
+  ],
+  "description": "Tre Xanh Digital cần tuyển vị trí Customer Support (Tech) tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về Zendesk và Tiếng Anh",
+   "Biết sử dụng Giao tiếp trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 17,
+  "title": "Technical Writer",
+  "company": "Lạc Việt Tech",
+  "location": "Làm việc từ xa",
+  "type": "Hợp đồng",
+  "level": "Middle",
+  "salaryMin": 16000000,
+  "salaryMax": 26000000,
+  "tags": [
+   "Markdown",
+   "API docs",
+   "Tiếng Anh"
+  ],
+  "description": "Lạc Việt Tech cần tuyển vị trí Technical Writer tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về Markdown và API docs",
+   "Biết sử dụng Tiếng Anh trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 18,
+  "title": "Game Developer (Unity)",
+  "company": "Hoa Sen Studio",
+  "location": "TP. Hồ Chí Minh",
+  "type": "Toàn thời gian",
+  "level": "Middle",
+  "salaryMin": 24000000,
+  "salaryMax": 40000000,
+  "tags": [
+   "Unity",
+   "C#",
+   "Game design"
+  ],
+  "description": "Hoa Sen Studio cần tuyển vị trí Game Developer (Unity) tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về Unity và C#",
+   "Biết sử dụng Game design trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 19,
+  "title": "Scrum Master",
+  "company": "Mekong Data",
+  "location": "Hà Nội",
+  "type": "Toàn thời gian",
+  "level": "Senior",
+  "salaryMin": 35000000,
+  "salaryMax": 50000000,
+  "tags": [
+   "Scrum",
+   "Kanban",
+   "Coaching"
+  ],
+  "description": "Mekong Data cần tuyển vị trí Scrum Master tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về Scrum và Kanban",
+   "Biết sử dụng Coaching trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ },
+ {
+  "id": 20,
+  "title": "Thực tập sinh Data",
+  "company": "Sao Mai Software",
+  "location": "Đà Nẵng",
+  "type": "Thực tập",
+  "level": "Intern",
+  "salaryMin": 4000000,
+  "salaryMax": 6000000,
+  "tags": [
+   "Python",
+   "SQL",
+   "Thống kê"
+  ],
+  "description": "Sao Mai Software cần tuyển vị trí Thực tập sinh Data tham gia đội sản phẩm, làm việc cùng đội ngũ trẻ, được đào tạo và có lộ trình thăng tiến rõ ràng.",
+  "requirements": [
+   "Có kinh nghiệm hoặc nền tảng tốt về Python và SQL",
+   "Biết sử dụng Thống kê trong công việc",
+   "Đọc hiểu tài liệu tiếng Anh cơ bản",
+   "Làm việc nhóm và giao tiếp tốt"
+  ]
+ }
+]
